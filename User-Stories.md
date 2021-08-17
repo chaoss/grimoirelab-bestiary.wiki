@@ -26,10 +26,12 @@
 - [x] QU7: Quan can add new ecosystems to the service.
 - [x] QU8: Quan can remove an ecosystem (an all the hierarchy of projects below) from the service.
 - [x] QU9: Quan can modify the metadata of an ecosystem (title, description, tags, etc).
-- [] QU10: Quan can add a dataset to a project
-- [] QU11: Quan can remove a dataset from a project
-- [] QU12: Quan wants to get the list of repositories from a GitHub organization and add their datasets (issues, prs, commits) to a project
-- [] QU13: Quan wants QU12 and filter out by forks
-- [] QU14: Quan wants QU12 and organize the datasets by projects
-- [] QU15: Quat wants QU12 and filter out by type of dataset
+- [ ] QU10: Quan can add a dataset to a project (git, github issues, github prs)
+- [ ] QU11: Quan can remove a dataset from a project
+- [ ] QU16: Quan wants to archive a dataset
+- [ ] QU12: Quan wants to get the list of repositories from a GitHub organization and add their datasets (issues, prs, commits) to a project
+- [ ] QU13: Quan wants QU12 and filter out by forks
+- [ ] QU14: Quan wants QU12 and organize the datasets by projects
+- [ ] QU15: Quan wants QU12 and filter out by type of dataset
+
 
